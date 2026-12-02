@@ -68,7 +68,7 @@ header {
 }
 
 .content-box {
-    padding: 1em;
+    padding: 2em;
     margin-bottom: 1em;
     border: 4px solid black;
     border-radius: 10px;
@@ -92,4 +92,24 @@ header {
     border: 2px solid var(--primary-color);
     border-radius: 10px;
     background-color: #e9e0e0;
+}
+
+img {
+    float: middle;
+}
+
+.content-box2 {
+    padding: 2em;
+    margin-bottom: 1em;
+    border: 4px solid black;
+    border-radius: 10px;
+    background-color: #05f5f5;
+}
+
+.content-box3 {
+    padding: 2em;
+    margin-bottom: 1em;
+    border: 4px solid black;
+    border-radius: 10px;
+    background-color: #1d05f5;
 }
